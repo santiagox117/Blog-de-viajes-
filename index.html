@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Blog Viajero</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    *{
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #000;
+    }
+
+    body{
+      background-color: #4CAF50; /* fondo verde */
+    }
+
+    header{
+      background-color: #6BCF7F;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1{
+      font-size: 26px;
+      letter-spacing: 2px;
+    }
+
+    nav a{
+      margin-left: 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .banner{
+      width: 100%;
+      height: 280px;
+      background: url('https://images.unsplash.com/photo-1501594907352-04cda38ebc29') center/cover no-repeat;
+      margin-bottom: 20px;
+    }
+
+    .container{
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 20px;
+    }
+
+    main{
+      background-color: #8FE3A0;
+      padding: 20px;
+    }
+
+    main h2{
+      font-size: 22px;
+      letter-spacing: 1.5px;
+      margin-bottom: 10px;
+    }
+
+    main p{
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    aside{
+      background-color: #A5E8B0;
+      padding: 20px;
+    }
+
+    aside h3{
+      font-size: 18px;
+      letter-spacing: 1.2px;
+      margin-bottom: 10px;
+    }
+
+    .perfil img{
+      width: 100%;
+      margin-bottom: 10px;
+    }
+
+    footer{
+      margin-top: 30px;
+      background-color: #6BCF7F;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    footer h4{
+      font-size: 16px;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+    }
+
+    footer p{
+      font-size: 13px;
+    }
+
+    @media(max-width: 768px){
+      .container{
+        grid-template-columns: 1fr;
+      }
+      footer{
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>OZEA</h1>
+    <nav>
+      <a href="#">INICIO</a>
+      <a href="#">BLOG</a>
+      <a href="#">CV</a>
+      <a href="#">CONTACTO</a>
+    </nav>
+  </header>
+
+  <section class="banner"></section>
+
+  <section class="container">
+    <main>
+      <h2>SOY UN GRAN VIAJERO</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.</p>
+      <p>Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris.</p>
+      <p>Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.</p>
+    </main>
+
+    <aside>
+      <div class="perfil">
+        <h3>A PROPOSITO DEL AUTOR</h3>
+        <img src="yo.jpg" alt="Foto de perfil" />
+        <img src="https://images.unsplash.com/photo
